@@ -1,0 +1,12 @@
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.15.3
+transformers==4.52.0
+peft==0.19.1
+accelerate==1.13.0
+qwen-omni-utils==0.0.8
+qwen-vl-utils==0.0.14
+av==17.0.1
+sentencepiece==0.2.1
+protobuf>=4.25

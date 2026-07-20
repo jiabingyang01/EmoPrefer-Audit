@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv*/
+data/*.csv
+data/video/
+data/audio/
+outputs/*
+!outputs/.gitkeep
+checkpoints/
+*.log
